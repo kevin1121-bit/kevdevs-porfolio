@@ -61,7 +61,7 @@ h = h.replace(/(<img[^>]*data-i18n-alt="([^"]+)"[^>]*>)/g, (tag, _o, key) => {
 });
 
 // Rutas relativas: la página vive un nivel más abajo
-h = h.replace(/(\s(?:href|src)=")(?!https?:|\/\/|#|mailto:|\.\.\/|data:)([^"]+)"/g, (m, pre, url) => {
+h = h.replace(/(\s(?:href|src)=")(?!https?:|\/|#|mailto:|\.\.\/|data:)([^"]+)"/g, (m, pre, url) => {
   if (url === './' ) return m;            // el propio selector EN
   if (url === 'en/') return pre + './"';  // EN -> esta misma página
   return pre + '../' + url + '"';
@@ -72,6 +72,8 @@ swap('<a href="./" hreflang="en" lang="en" data-lang="en">', '<a href="./" hrefl
 
 // Páginas de servicio: en inglés tienen su propia ruta
 for (const s of require('./services-data')) h = h.split('href="../' + s.es.slug + '/"').join('href="' + s.en.slug + '/"');
+
+h = h.split('href="/privacidad/"').join('href="/en/privacy/"');
 
 // Enlaces de WhatsApp con el mensaje en inglés
 const waEn = 'https://wa.me/573057414408?text=' + encodeURIComponent(enx.wa);

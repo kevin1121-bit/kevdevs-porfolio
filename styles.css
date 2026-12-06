@@ -299,6 +299,19 @@ a.browser-view:hover img{transform:scale(1.02)}
 .related .pillar-sub{color:var(--n-700)}
 .related .pillar-icon{background:var(--a-100);color:var(--a-700)}
 
+/* Política de privacidad */
+.legal-hero-inner{padding-top:128px;padding-bottom:56px;display:flex;flex-direction:column;gap:12px}
+.legal-hero h1{font-size:clamp(36px,4.4vw,56px);line-height:1.04;letter-spacing:-0.03em;color:var(--n-100)}
+.legal-updated{color:var(--a-200);font-size:15px;font-weight:600}
+.legal{padding-top:56px;padding-bottom:96px}
+.legal>*{max-width:760px}
+.legal h2{font-size:24px;margin:40px 0 12px}
+.legal h2:first-child{margin-top:0}
+.legal p{font-size:16px;line-height:1.65;color:var(--n-800);margin:0 0 12px;max-width:70ch}
+.legal .legal-back{margin-top:40px}
+.legal-foot .contact-inner{padding-top:32px;padding-bottom:32px}
+.legal-foot .footer-row{margin-top:0;border-top:0;padding-top:0}
+
 /* Página 404 */
 .nf{min-height:100vh;display:flex;flex-direction:column;background:var(--a-900);color:var(--n-100)}
 .nf .header{position:static}

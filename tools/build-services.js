@@ -226,6 +226,83 @@ ${waBar}
 `;
 }
 
+// ---------- Política de privacidad (/privacidad/ y /en/privacy/) ----------
+const PRIV = require('./privacy-data');
+const privUrl = L => SITE + (L === 'en' ? '/en/' : '/') + PRIV[L].slug + '/';
+const privRel = L => (L === 'en' ? '/en/' : '/') + PRIV[L].slug + '/';
+function legalPage(L) {
+  const d = PRIV[L], t = T[L], sh = SHARED[L];
+  const row = between(sh.footer, '<div class="footer-row">', '</div>', 'pie');
+  return `<!DOCTYPE html>
+<html lang="${L}">
+<head>
+<!-- Generado por tools/build-services.js a partir de tools/privacy-data.js. No lo edites a mano. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+${sh.head}
+<title>${esc(d.title)}</title>
+<meta name="description" content="${attr(d.desc)}">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="${privUrl(L)}">
+<link rel="alternate" hreflang="es" href="${privUrl('es')}">
+<link rel="alternate" hreflang="en" href="${privUrl('en')}">
+<link rel="alternate" hreflang="x-default" href="${privUrl('es')}">
+<meta name="theme-color" content="#0e2638">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+${sh.goat}
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JTTG1E0RCR"></script>
+<script src="/ga.js"></script>
+</head>
+<body class="legal-page" data-svc="privacy">
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="${t.home}" class="brand">${sh.brand}</a>
+    <nav class="nav">
+      ${t.nav.map(([h, l]) => `<a href="${h}">${esc(l)}</a>`).join('\n      ')}
+    </nav>
+    <nav class="lang" aria-label="${t.lang}">
+      ${L === 'es'
+        ? `<a href="${privRel('es')}" hreflang="es" lang="es" class="is-active" aria-current="page">ES</a><a href="${privRel('en')}" hreflang="en" lang="en">EN</a>`
+        : `<a href="${privRel('es')}" hreflang="es" lang="es">ES</a><a href="${privRel('en')}" hreflang="en" lang="en" class="is-active" aria-current="page">EN</a>`}
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero legal-hero">
+  <div class="container legal-hero-inner">
+    <h1>${esc(d.h1)}</h1>
+    <p class="legal-updated">${esc(d.updated)}</p>
+  </div>
+</section>
+<section class="container legal">
+  ${d.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>\n  ${ps.map(p => `<p>${esc(p)}</p>`).join('\n  ')}`).join('\n  ')}
+  <p class="legal-back"><a class="btn btn-primary" href="${t.home}">${esc(d.back)}</a></p>
+</section>
+</main>
+
+<footer class="contact legal-foot">
+  <div class="container contact-inner">
+    ${row}
+  </div>
+</footer>
+
+<script src="/script.js" defer></script>
+</body>
+</html>
+`;
+}
+for (const L of ['es', 'en']) {
+  const dir = path.join(root, ...(L === 'en' ? ['en', PRIV.en.slug] : [PRIV.es.slug]));
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), legalPage(L));
+}
+
 let count = 0;
 for (const s of SERVICES) {
   for (const L of ['es', 'en']) {
@@ -247,6 +324,7 @@ const entry = (loc, es, en, prio) => `  <url>
   </url>`;
 const urls = [entry(SITE + '/', SITE + '/', SITE + '/en/', '1.0'), entry(SITE + '/en/', SITE + '/', SITE + '/en/', '0.9')];
 for (const s of SERVICES) for (const L of ['es', 'en']) urls.push(entry(url(L, s), url('es', s), url('en', s), '0.8'));
+for (const L of ['es', 'en']) urls.push(entry(privUrl(L), privUrl('es'), privUrl('en'), '0.3'));
 fs.writeFileSync(path.join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.join('\n')}

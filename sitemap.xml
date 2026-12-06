@@ -96,4 +96,20 @@
     <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://hagalelabs.dev/privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/privacidad/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/privacidad/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
