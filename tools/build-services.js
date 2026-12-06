@@ -136,6 +136,9 @@ ${JSON.stringify(jsonLd(L, s), null, 2)}
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 ${sh.goat}
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JTTG1E0RCR"></script>
+<script src="/ga.js"></script>
 </head>
 <body class="svc-page" data-svc="${s.id}" data-wa="${attr(d.wa)}">
 
