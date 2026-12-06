@@ -247,6 +247,16 @@ ${sh.head}
 <link rel="alternate" hreflang="es" href="${privUrl('es')}">
 <link rel="alternate" hreflang="en" href="${privUrl('en')}">
 <link rel="alternate" hreflang="x-default" href="${privUrl('es')}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hágale Labs">
+<meta property="og:title" content="${attr(d.title)}">
+<meta property="og:description" content="${attr(d.desc)}">
+<meta property="og:url" content="${privUrl(L)}">
+<meta property="og:image" content="${SITE}/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${SITE}/og-image.png">
 <meta name="theme-color" content="#0e2638">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">

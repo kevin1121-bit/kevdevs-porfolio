@@ -29,15 +29,15 @@
     "trust.2.title": "Acompañamiento",
     "trust.2.body": "Sigo disponible después del lanzamiento para ajustes y soporte.",
     "services.title": "Lo que construyo para tu negocio.",
-    "services.lead": "De asistentes con IA a páginas web y apps. Una sola persona responsable del proyecto, de principio a fin.",
+    "services.lead": "De asistentes con IA a apps y software a tu medida. Una sola persona responsable del proyecto, de principio a fin.",
     "svc.0.title": "Asistente de WhatsApp 24/7",
     "svc.0.body": "Atiende a tus clientes en WhatsApp y en tu web: responde preguntas, agenda citas y toma pedidos, las 24 horas.",
     "svc.1.title": "Bots con IA para tu negocio",
     "svc.1.body": "Trabajan para ti y tu equipo: leen documentos, resumen información, preparan cotizaciones y redactan reportes.",
     "svc.2.title": "Automatización con n8n",
     "svc.2.body": "Conecto las herramientas que ya usas para que las tareas repetitivas se hagan solas.",
-    "svc.3.title": "Desarrollo web a la medida",
-    "svc.3.body": "Páginas y plataformas rápidas, fáciles de usar y pensadas para que tus visitantes se conviertan en clientes.",
+    "svc.3.title": "Desarrollo a la medida",
+    "svc.3.body": "Plataformas, sistemas internos e integraciones hechos para la forma en que trabaja tu negocio.",
     "svc.4.title": "Apps móviles",
     "svc.4.body": "Tu aplicación para iPhone y Android, desde la idea hasta publicarla en las tiendas.",
     "svc.5.title": "Sistemas y bases de datos",
@@ -189,15 +189,15 @@
     "trust.2.title": "Ongoing support",
     "trust.2.body": "I stay available after launch for adjustments and support.",
     "services.title": "What I build for your business.",
-    "services.lead": "From AI assistants to websites and apps. One person accountable for your project, start to finish.",
+    "services.lead": "From AI assistants to apps and custom software. One person accountable for your project, start to finish.",
     "svc.0.title": "24/7 WhatsApp assistant",
     "svc.0.body": "Serves your customers on WhatsApp and your website: answers questions, books appointments and takes orders, around the clock.",
     "svc.1.title": "AI bots for your business",
     "svc.1.body": "They work for you and your team: read documents, summarize information, prepare quotes and write reports.",
     "svc.2.title": "Automation with n8n",
     "svc.2.body": "I connect the tools you already use so repetitive tasks run on their own.",
-    "svc.3.title": "Custom web development",
-    "svc.3.body": "Fast, easy-to-use sites and platforms designed to turn visitors into customers.",
+    "svc.3.title": "Custom software",
+    "svc.3.body": "Platforms, internal systems and integrations built around the way your business works.",
     "svc.4.title": "Mobile apps",
     "svc.4.body": "Your app for iPhone and Android, from the idea to the app stores.",
     "svc.5.title": "Systems and databases",
@@ -335,11 +335,11 @@
       "software a la medida"
     ],
     "wa": "Hola Kevin, vi Hágale Labs y quiero hablar de un proyecto.",
-    "title": "Hágale Labs | Webs, apps y automatización con IA en Colombia",
+    "title": "Hágale Labs | Bots con IA, apps y automatización en Colombia",
     "ogTitle": "Hágale Labs | Webs, apps y automatización con IA",
-    "ogDesc": "¿Tienes el negocio o la idea? Hágale. Asistentes con IA, automatización con n8n, páginas web y apps móviles.",
+    "ogDesc": "¿Tienes el negocio o la idea? Hágale. Asistentes y bots con IA, automatización y apps a la medida.",
     "ogAlt": "Hágale Labs — Kevin Gutiérrez, desarrollador de software en Medellín",
-    "desc": "Hágale Labs, el laboratorio de Kevin Gutiérrez, desarrollador full-stack en Medellín, Colombia. Creo asistentes con IA para WhatsApp, automatizaciones con n8n, páginas web y apps móviles para pymes y emprendedores."
+    "desc": "Asistentes de WhatsApp y bots con IA, automatizaciones y apps a la medida para pymes y emprendedores. Hágale Labs, desarrollo de software en Medellín."
   },
   "en": {
     "typer": [
@@ -350,11 +350,11 @@
       "custom software"
     ],
     "wa": "Hi Kevin, I saw Hágale Labs and I'd like to talk about a project.",
-    "title": "Hágale Labs | Web, mobile apps and AI automation in Colombia",
+    "title": "Hágale Labs | AI bots, apps and automation in Colombia",
     "ogTitle": "Hágale Labs | Websites, apps and AI automation",
-    "ogDesc": "Got the business or the idea? Hágale. AI assistants, n8n automation, websites and mobile apps from Medellín, Colombia.",
+    "ogDesc": "Got the business or the idea? Hágale. AI assistants and bots, automation and custom apps from Medellín, Colombia.",
     "ogAlt": "Hágale Labs — Kevin Gutiérrez, software developer in Medellín",
-    "desc": "Hágale Labs, the lab of Kevin Gutiérrez, full-stack developer in Medellín, Colombia. I build AI assistants for WhatsApp, n8n automations, websites and mobile apps for small businesses and entrepreneurs."
+    "desc": "WhatsApp assistants and AI bots, automations and custom apps for small businesses and entrepreneurs. Hágale Labs, software development in Medellín, Colombia."
   }
 };
   var PHONE = '573057414408';

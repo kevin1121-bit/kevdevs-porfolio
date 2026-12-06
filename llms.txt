@@ -1,6 +1,6 @@
 # Hágale Labs
 
-> Hágale Labs (antes KevDevs) es el laboratorio digital de Kevin Andrés Gutiérrez, desarrollador de software en Medellín, Colombia, con más de 5 años de experiencia. Construye asistentes de WhatsApp con IA, bots con IA para tareas internas, automatizaciones con n8n, páginas web a la medida y apps móviles con Flutter para pymes, negocios en funcionamiento y emprendedores con una idea. Atiende en español e inglés, en Colombia y Latinoamérica.
+> Hágale Labs (antes KevDevs) es el laboratorio digital de Kevin Andrés Gutiérrez, desarrollador de software en Medellín, Colombia, con más de 5 años de experiencia. Construye asistentes de WhatsApp con IA, bots con IA para tareas internas, automatizaciones con n8n, software a la medida y apps móviles para pymes, negocios en funcionamiento y emprendedores con una idea. Atiende en español e inglés, en Colombia y Latinoamérica.
 
 Una sola persona responsable del proyecto de principio a fin. El primer paso es un diagnóstico gratuito y sin compromiso. Al terminar, el cliente recibe el código, los accesos y la documentación de su proyecto, y tiene soporte después del lanzamiento.
 
@@ -13,7 +13,7 @@ Una sola persona responsable del proyecto de principio a fin. El primer paso es 
 - Bots con IA para tu negocio: trabajan para el dueño y su equipo; leen documentos, resumen información, preparan cotizaciones y redactan reportes.
 - Desarrollo a la medida: software hecho para el proceso específico de cada negocio.
 - Automatización con n8n: conecta las herramientas que el negocio ya usa para que las tareas repetitivas se hagan solas.
-- Desarrollo web a la medida: páginas y plataformas rápidas, fáciles de usar y orientadas a convertir visitantes en clientes.
+- Desarrollo a la medida: plataformas, sistemas internos e integraciones hechos para la forma en que trabaja cada negocio.
 - Apps móviles con Flutter: aplicaciones para iPhone y Android, desde la idea hasta su publicación en las tiendas.
 - Sistemas y bases de datos: backend, almacenamiento seguro de información e integración entre sistemas.
 - Mantenimiento y soporte: actualizaciones, mejoras y monitoreo.
