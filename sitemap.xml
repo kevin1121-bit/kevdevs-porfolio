@@ -1,9 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://kevgvdevs.com/</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://hagalelabs.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/"/>
+    <lastmod>2026-12-06</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/asistente-whatsapp/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/asistente-whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/whatsapp-assistant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/asistente-whatsapp/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/en/whatsapp-assistant/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/asistente-whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/whatsapp-assistant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/asistente-whatsapp/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/bots-ia/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/bots-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/ai-bots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/bots-ia/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/en/ai-bots/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/bots-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/ai-bots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/bots-ia/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/automatizacion/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/automatizacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/automatizacion/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/en/automation/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/automatizacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/automatizacion/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/apps-moviles/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/apps-moviles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/mobile-apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/apps-moviles/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/en/mobile-apps/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/apps-moviles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/mobile-apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/apps-moviles/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/desarrollo-a-la-medida/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/desarrollo-a-la-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/custom-software/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/desarrollo-a-la-medida/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hagalelabs.dev/en/custom-software/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hagalelabs.dev/desarrollo-a-la-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hagalelabs.dev/en/custom-software/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hagalelabs.dev/desarrollo-a-la-medida/"/>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

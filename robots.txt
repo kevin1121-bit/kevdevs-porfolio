@@ -2,7 +2,7 @@
 User-agent: *
 Allow: /
 
-# Buscadores y asistentes con IA: permitidos para que puedan citar y recomendar KevDevs
+# Buscadores y asistentes con IA: permitidos para que puedan citar y recomendar Hágale Labs
 User-agent: GPTBot
 Allow: /
 
@@ -39,4 +39,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://kevgvdevs.com/sitemap.xml
+Sitemap: https://hagalelabs.dev/sitemap.xml

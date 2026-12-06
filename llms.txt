@@ -1,31 +1,51 @@
-# KevDevs
+# Hágale Labs
 
-> KevDevs es el estudio de Kevin Andrés Gutiérrez, desarrollador full-stack en Medellín, Colombia, con más de 5 años de experiencia. Construye asistentes con IA, automatizaciones con n8n, páginas web a la medida y apps móviles con Flutter para pymes, startups y emprendedores. Atiende en español e inglés, en Colombia y Latinoamérica.
+> Hágale Labs (antes KevDevs) es el laboratorio digital de Kevin Andrés Gutiérrez, desarrollador de software en Medellín, Colombia, con más de 5 años de experiencia. Construye asistentes de WhatsApp con IA, bots con IA para tareas internas, automatizaciones con n8n, páginas web a la medida y apps móviles con Flutter para pymes, negocios en funcionamiento y emprendedores con una idea. Atiende en español e inglés, en Colombia y Latinoamérica.
 
-Una sola persona responsable del proyecto de principio a fin. Al terminar, el cliente recibe el código, los accesos y la documentación de su proyecto, y tiene soporte después del lanzamiento.
+Una sola persona responsable del proyecto de principio a fin. El primer paso es un diagnóstico gratuito y sin compromiso. Al terminar, el cliente recibe el código, los accesos y la documentación de su proyecto, y tiene soporte después del lanzamiento.
+
+- Sitio en español: https://hagalelabs.dev/
+- Sitio en inglés: https://hagalelabs.dev/en/
 
 ## Servicios
 
-- Asistentes con IA: asistentes en WhatsApp y en la web que responden a clientes y agendan citas las 24 horas.
-- Integraciones con IA y Claude: lectura de documentos, resúmenes de información y redacción de contenido.
+- Asistente de WhatsApp 24/7: atiende a los clientes del negocio en WhatsApp y en la web; responde preguntas, agenda citas y toma pedidos las 24 horas.
+- Bots con IA para tu negocio: trabajan para el dueño y su equipo; leen documentos, resumen información, preparan cotizaciones y redactan reportes.
+- Desarrollo a la medida: software hecho para el proceso específico de cada negocio.
 - Automatización con n8n: conecta las herramientas que el negocio ya usa para que las tareas repetitivas se hagan solas.
 - Desarrollo web a la medida: páginas y plataformas rápidas, fáciles de usar y orientadas a convertir visitantes en clientes.
 - Apps móviles con Flutter: aplicaciones para iPhone y Android, desde la idea hasta su publicación en las tiendas.
 - Sistemas y bases de datos: backend, almacenamiento seguro de información e integración entre sistemas.
 - Mantenimiento y soporte: actualizaciones, mejoras y monitoreo.
 
+## Páginas de servicio
+
+- [Asistente de WhatsApp 24/7](https://hagalelabs.dev/asistente-whatsapp/): Un asistente con inteligencia artificial que atiende a tus clientes por WhatsApp las 24 horas: responde preguntas, agenda citas y toma pedidos. Hecho en Medellín para pymes de Colombia y Latinoamérica. En inglés: https://hagalelabs.dev/en/whatsapp-assistant/
+- [Bots con IA para tu negocio](https://hagalelabs.dev/bots-ia/): Bots con inteligencia artificial que trabajan para ti y tu equipo: leen documentos, resumen información, preparan cotizaciones y redactan reportes. Desarrollo a la medida desde Medellín, Colombia. En inglés: https://hagalelabs.dev/en/ai-bots/
+- [Automatización](https://hagalelabs.dev/automatizacion/): Conecto las herramientas que ya usas (WhatsApp, correo, hojas de cálculo, CRM, facturación) para que las tareas repetitivas se hagan solas. Automatización con n8n desde Medellín, Colombia. En inglés: https://hagalelabs.dev/en/automation/
+- [Apps para celular](https://hagalelabs.dev/apps-moviles/): Tu aplicación para iPhone y Android, desde la idea hasta publicarla en App Store y Google Play. Desarrollo de apps móviles a la medida desde Medellín, Colombia. En inglés: https://hagalelabs.dev/en/mobile-apps/
+- [Desarrollo a la medida](https://hagalelabs.dev/desarrollo-a-la-medida/): Plataformas web, sistemas internos e integraciones hechos para la forma en que trabaja tu negocio. Desarrollo de software a la medida desde Medellín, Colombia. En inglés: https://hagalelabs.dev/en/custom-software/
+
 ## Proceso
 
-1. Diagnóstico: entender el negocio y definir el problema a resolver.
+1. Diagnóstico gratuito: entender el negocio y definir el problema a resolver.
 2. Propuesta: alcance, tiempos y entregables claros antes de escribir código.
 3. Construcción: avances frecuentes que el cliente puede ver y probar.
 4. Lanzamiento: publicación, entrega y soporte.
 
 ## Proyectos
 
-- TocToc!: app móvil (Flutter) que digitaliza los procesos de las unidades residenciales cerradas. En desarrollo.
+- TocToc!: app móvil (Flutter) para conjuntos residenciales cerrados. El residente crea pases de visita con QR que la portería valida con un escaneo; incluye avisos al instante, registro y reclamo de paquetes, reservas de zonas comunes, revisión de zonas sociales y un panel de administración en tiempo real con ingresos, paquetes, reservas y turnos de guardas. En desarrollo.
+- [Credique](https://credique.com): fintech que no tenía presencia en internet. Se le creó su sitio web para atraer afiliados y clientes a sus productos financieros, con el objetivo de aumentar ventas y retención. En producción.
 - Apnea, respiración consciente: app móvil (Flutter) de entrenamientos de respiración para apnea y meditación. En desarrollo.
-- [Credique](https://credique.com): sitio web en producción.
+
+## Cómo contactar
+
+El sitio tiene un formulario de 3 preguntas (qué tiene el cliente hoy, qué necesita y para cuándo) que abre WhatsApp con el mensaje redactado. También se puede escribir directo:
+
+- WhatsApp: https://wa.me/573057414408
+- Correo: contacto@kevgvdevs.com
+- LinkedIn: https://www.linkedin.com/in/kevin-andres-gutierrez-vergara-16bb47234/
 
 ## Tecnologías
 
@@ -37,9 +57,6 @@ Claude, n8n, React, Angular, TypeScript, JavaScript, Redux, Flutter, Node.js, .N
 - Indra Colombia (2022 – 2023): desarrollo full-stack con NoSQL, Polymer, LitElement y Cells (framework de BBVA).
 - Hounsou International (2020 – 2022): desarrollo full-stack con React, Redux, TypeScript, Node.js, MongoDB y GraphQL.
 
-## Contacto
+## In English
 
-- Sitio web: https://kevgvdevs.com/
-- WhatsApp: https://wa.me/573057414408
-- Correo: contacto@kevgvdevs.com
-- LinkedIn: https://www.linkedin.com/in/kevin-andres-gutierrez-vergara-16bb47234/
+Hágale Labs (formerly KevDevs) is the digital lab of Kevin Andrés Gutiérrez, a software developer in Medellín, Colombia, with 5+ years of experience. He builds AI WhatsApp assistants, AI bots for internal tasks, n8n automations, custom websites and Flutter mobile apps for small businesses and founders, in Spanish and English. First step: a free, no-commitment diagnosis. English site: https://hagalelabs.dev/en/
